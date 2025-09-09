@@ -1,0 +1,23 @@
+# Python-related files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Log and temporary files
+input.wav
+
+# LLM and STT models (large files)
+# These should be managed via a separate method if needed for collaboration,
+# or simply downloaded by each user of the project.
+models/
+
+# Sensitive data
+.env
+
+# Build outputs
+# If you rebuild whisper.cpp, this folder is created.
+whisper.cpp/build/
